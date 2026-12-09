@@ -51,6 +51,16 @@ assets/img/og/        Imágenes para compartir en redes (1200×630); fuente en t
    - Activa **Enforce HTTPS** cuando GitHub lo permita.
    - No toques los registros **MX** (correo en Google).
 
+## Guía de marca (marca.thekeyaudit.com)
+
+La carpeta `marca/` es la guía de marca oficial 1.0, un sitio estático independiente (un solo `index.html` con sus archivos en `marca/assets/`).
+
+1. En Hostinger → **Dominios → Subdominios**, crea `marca` apuntando a la carpeta `public_html/marca`.
+2. Sube o despliega la carpeta `marca/` ahí y activa SSL para el subdominio.
+3. `marca/.htaccess` fuerza `https://marca.thekeyaudit.com` (también si alguien entra por `thekeyaudit.com/marca/`).
+
+Las secciones se abren con enlaces como `https://marca.thekeyaudit.com/#/color`. Para actualizarla, se vuelve a generar desde el artefacto de la guía y se reemplaza la carpeta completa.
+
 ## Aviso de privacidad
 
 - El texto vive en `src/legal/aviso-de-privacidad.es.html` y `src/legal/privacy-notice.en.html` (solo el contenido: títulos, párrafos, listas y tabla).
